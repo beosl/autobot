@@ -1,3 +1,4 @@
+
 <?php
 error_reporting(0);
 set_time_limit(0);
@@ -294,7 +295,7 @@ $response = curl_exec($ch);
         if ($retryCount < $maxRetries) {
             $retryCount++;
             unlink($cookie);
-            goto 'user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36',;
+            goto cart;
         }
     }
 $response = html_entity_decode($response);
